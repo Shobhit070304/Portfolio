@@ -3,16 +3,20 @@ import { Badge } from "@/components/ui/badge";
 const skills = [
   "C++",
   "JavaScript",
+  "TypeScript",
+  "Python",
+  "SQL",
   "React.js",
+  "Next.js",
   "Node.js",
   "Express.js",
+  "FastAPI",
   "REST APIs",
-  "MySQL",
+  "AWS Lambda",
   "MongoDB",
+  "MySQL",
   "Redis",
-  "Docker",
   "Git",
-  "Tailwind",
 ];
 
 const SkillsSection = () => {

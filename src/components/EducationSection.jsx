@@ -3,9 +3,9 @@ import { GraduationCap } from "lucide-react";
 const education = [
     {
         institution: "Jamia Hamdard University",
-        degree: "Bachelors of Technology - CSE",
-        period: "Sep 2021 - May 2025",
-        description: "Computer Science & Engineering. Studied DSA, OOP, DBMS, OS, Computer Networks.",
+        degree: "B.Tech in Computer Science and Engineering",
+        period: "2021 – 2025",
+        description: "CGPA: 8.0/10 · Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks.",
     },
 ];
 

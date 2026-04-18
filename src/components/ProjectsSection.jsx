@@ -1,51 +1,25 @@
 import { Badge } from "@/components/ui/badge";
 import { ExternalLink, Github } from "lucide-react";
 import Voltspot from "../assets/voltspot.png";
-import Concisio from "../assets/concisio.png";
 import Linkly from "../assets/linkly.png";
-import QuickReadMe from "../assets/quickreadme.png";
 
 const projects = [
   {
     title: "Voltspot",
-    description: "An EV charging platform centered on location-based discovery, charging cost insights, secure access, and smooth system performance.",
-    tags: ["React", "Node", "Express", "MongoDB", "Redis", "Firebase", "Tailwind", "Maps API"],
+    description: "Location-aware EV charging station finder with real-time availability, Redis-cached APIs, geospatial queries, and Firebase + JWT authentication — handling 100+ concurrent requests reliably.",
+    tags: ["TypeScript", "Node.js", "Express.js", "React.js", "MongoDB", "Redis", "Firebase", "Maps API"],
     source: "https://github.com/Shobhit070304/VoltSpot",
     demo: "https://voltspot.vercel.app",
-    image: Voltspot, // Placeholder
-  },
-  {
-    title: "Concisio",
-    description: "An AI-powered summarization platform designed for organizing notes, processing documents and videos, and maintaining reliable backend operations.",
-    tags: ["React", "Node", "Express", "MongoDB", "Tailwind", "LLM API"],
-    source: "https://github.com/Shobhit070304/Concisio",
-    demo: "https://concisio.vercel.app",
-    image: Concisio, // Placeholder
+    image: Voltspot,
   },
   {
     title: "Linkly",
-    description: "A modern URL management system focused on fast redirection, link analytics, access control, and consistent request handling.",
-    tags: ["React",
-      "Node",
-      "Express",
-      "MongoDB",
-      "Redis",
-      "Firebase",
-      "Tailwind"],
+    description: "URL shortening service with Base62 encoding, Redis-cached redirects, QR code generation, and Firebase authentication — built on a scalable Spring Boot + MongoDB backend.",
+    tags: ["Java", "Spring Boot", "React.js", "MongoDB", "Redis", "Firebase"],
     source: "https://github.com/Shobhit070304/Linkly",
     demo: "https://linkly1.vercel.app/",
-    image: Linkly, // Placeholder
+    image: Linkly,
   },
-  {
-    title: "QuickReadMe",
-    description: "Generate the sleekest, most modern GitHub profile README in seconds, powered by AI.",
-    tags: ["React",
-      "Gemini",
-      "Tailwind"],
-    source: "https://github.com/Shobhit070304/QuickReadMe",
-    demo: "https://quickreadme.vercel.app/",
-    image: QuickReadMe, // Placeholder
-  }
 ];
 
 const ProjectsSection = () => {
@@ -53,13 +27,13 @@ const ProjectsSection = () => {
     <section className="animate-fade-in" style={{ animationDelay: "0.4s" }}>
       <div className="text-center mb-6">
         <Badge variant="secondary" className="mb-2 text-xs bg-primary text-primary-foreground">
-          Selected Works
+          Backend & Full Stack
         </Badge>
         <h2 className="text-2xl font-heading font-medium mb-2">
           Things I've Built
         </h2>
         <p className="text-sm text-muted-foreground max-w-md mx-auto">
-          A collection of projects that showcase my passion for development.
+          Production-grade systems with REST APIs, caching layers, auth, and database design.
         </p>
       </div>
 

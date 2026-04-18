@@ -1,11 +1,27 @@
-import { Briefcase } from "lucide-react";
+import MrikalLogo from "../assets/mrikal.png";
+import CodsoftLogo from "../assets/codsoft.png";
 
 const experiences = [
   {
+    company: "Mrikal",
+    role: "Full Stack Developer Intern",
+    period: "Jan 2026 – Present",
+    logo: MrikalLogo,
+    description: [
+      "Engineered high-performance serverless workflows on AWS Lambda for the WaitZeros healthcare platform, optimizing data flow and eliminating critical administrative bottlenecks weekly.",
+      "Developed fast and reliable backend APIs for a real-time walk-in booking system, improving slot management and speeding up overall backend processing throughput by 40%.",
+      "Created a comprehensive admin portal and integrated geospatial map APIs for a global NGO platform, enabling seamless management of thousands of regional innovation records.",
+    ],
+  },
+  {
     company: "Codsoft",
-    role: "Frontend Developer Intern",
-    period: "Jan 2024 - Feb 2024",
-    description: "Implemented a React-based frontend, improving performance by 40% while maintaining design consistency.",
+    role: "Backend Developer Intern",
+    period: "Jan 2024 – Feb 2024",
+    logo: CodsoftLogo,
+    description: [
+      "Designed and built reliable RESTful APIs for a responsive hotel review platform using Express.js and MongoDB, ensuring fast data retrieval across 50+ property listings.",
+      "Implemented secure JWT authentication and optimized database structures for search endpoints, smoothly supporting over 100 daily active users without compromising performance.",
+    ],
   },
 ];
 
@@ -17,9 +33,11 @@ const WorkExperience = () => {
         {experiences.map((exp) => (
           <div key={exp.company} className="flex gap-3 p-3 -mx-2 rounded-lg hover:bg-accent/50 transition-colors border border-transparent hover:border-border">
             <div className="mt-1">
-              <div className="p-2 rounded-full bg-primary/10 text-primary">
-                <Briefcase className="w-4 h-4" />
-              </div>
+              <img
+                src={exp.logo}
+                alt={`${exp.company} logo`}
+                className="w-9 h-9 rounded-full object-cover border border-border"
+              />
             </div>
             <div className="flex-1">
               <div className="flex justify-between items-start mb-1">
@@ -33,9 +51,14 @@ const WorkExperience = () => {
                   {exp.period}
                 </span>
               </div>
-              <p className="text-xs text-muted-foreground mt-1 leading-relaxed">
-                {exp.description}
-              </p>
+              <ul className="text-xs text-muted-foreground mt-2 leading-relaxed space-y-1.5">
+                {exp.description.map((bullet, idx) => (
+                  <li key={idx} className="flex items-start gap-1.5">
+                    <span className="mt-1.5 w-1 h-1 rounded-full bg-primary shrink-0" />
+                    {bullet}
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         ))}

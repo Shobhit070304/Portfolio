@@ -12,7 +12,7 @@ const HeroSection = () => {
           Hi, I'm Shobhit
         </h1>
         <p className="text-xs md:text-sm text-muted-foreground leading-relaxed max-w-lg mb-4">
-          I care about how systems behave as they grow, not just how they look today.
+          Building robust APIs and backend systems that scale effortlessly.
         </p>
         {/* Why this button showing cross on hover */}
         {/* I want to open this resume in new tab */}

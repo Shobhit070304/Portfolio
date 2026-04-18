@@ -23,20 +23,18 @@ const profiles = [
   {
     name: "LeetCode",
     url: "https://leetcode.com/u/sharmashobhit1000/",
-
   },
   {
-    name: "Codeforces",
-    url: "https://codeforces.com/profile/Shobhit07"
+    name: "GeeksforGeeks",
+    url: "https://auth.geeksforgeeks.org/user/Shobhit070304/",
   },
-
   {
-    name: "Codechef",
-    url: "https://www.codechef.com/users/shobhit_77"
+    name: "Coding Ninjas",
+    url: "https://www.codingninjas.com/codestudio/profile/Shobhit070304",
   },
   {
     name: "HackerRank",
-    url: "https://www.hackerrank.com/sharmashobhit102"
+    url: "https://www.hackerrank.com/sharmashobhit102",
   },
 ];
 
