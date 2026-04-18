@@ -16,7 +16,7 @@ const DockNavigation = () => {
   const navItems = [
     { icon: Home, href: "#", label: "Home" },
     { icon: Github, href: "https://github.com/Shobhit070304", label: "GitHub" },
-    { icon: Linkedin, href: "https://www.linkedin.com/in/shobhit-kumar-sharma-17bb4223a/", label: "LinkedIn" },
+    { icon: Linkedin, href: "https://www.linkedin.com/in/shobhit-sharma-17bb4223a/", label: "LinkedIn" },
   ];
 
   return (
