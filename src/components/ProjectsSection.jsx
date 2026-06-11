@@ -6,16 +6,16 @@ import Linkly from "../assets/linkly.png";
 const projects = [
   {
     title: "Voltspot",
-    description: "Location-aware EV charging station finder with real-time availability, Redis-cached APIs, geospatial queries, and Firebase + JWT authentication — handling 100+ concurrent requests reliably.",
-    tags: ["TypeScript", "Node.js", "Express.js", "React.js", "MongoDB", "Redis", "Firebase", "Maps API"],
+    description: "EV charging platform featuring MongoDB 2Dsphere proximity searches, a WebSocket-driven network analytics dashboard tracking 4+ operational metrics, and a Redis cache-first query system serving 60% of requests from memory — reducing database load by 40% and handling 100+ concurrent users with sub-millisecond response rates.",
+    tags: ["TypeScript", "Node.js", "Express.js", "React.js", "MongoDB", "Redis", "Firebase"],
     source: "https://github.com/Shobhit070304/VoltSpot",
     demo: "https://voltspot.vercel.app",
     image: Voltspot,
   },
   {
     title: "Linkly",
-    description: "URL shortening service with Base62 encoding, Redis-cached redirects, QR code generation, and Firebase authentication — built on a scalable Spring Boot + MongoDB backend.",
-    tags: ["Java", "Spring Boot", "React.js", "MongoDB", "Redis", "Firebase"],
+    description: "High-performance URL shortening platform with custom aliases, click-limit thresholds, and expiration policies. Built a Redis cache-first redirect system reducing latency from ~80ms to <5ms (16× speedup). Integrated an async BullMQ pipeline and bot-detection middleware to offload telemetry to 10+ social platforms with zero latency overhead.",
+    tags: ["Node.js", "Express.js", "React.js", "PostgreSQL", "Redis", "BullMQ", "Firebase"],
     source: "https://github.com/Shobhit070304/Linkly",
     demo: "https://linkly1.vercel.app/",
     image: Linkly,

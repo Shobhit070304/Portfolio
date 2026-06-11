@@ -4,13 +4,15 @@ import CodsoftLogo from "../assets/codsoft.png";
 const experiences = [
   {
     company: "Mrikal",
-    role: "Full Stack Developer Intern",
+    role: "Full Stack Intern",
     period: "Jan 2026 – Present",
     logo: MrikalLogo,
     description: [
-      "Engineered high-performance serverless workflows on AWS Lambda for the WaitZeros healthcare platform, optimizing data flow and eliminating critical administrative bottlenecks weekly.",
-      "Developed fast and reliable backend APIs for a real-time walk-in booking system, improving slot management and speeding up overall backend processing throughput by 40%.",
-      "Created a comprehensive admin portal and integrated geospatial map APIs for a global NGO platform, enabling seamless management of thousands of regional innovation records.",
+      "Resolved critical database synchronization and persistence inconsistencies in patient workflows, strengthening production reliability by 25% across appointments, billing, prescriptions, and administrative microservices.",
+      "Engineered decoupled backend processing flows using event-driven design to isolate billing and queue services, reducing inter-service dependency and enhancing request-handling throughput by 30% under heavy production traffic workloads.",
+      "Implemented secure admin moderation systems with role-based access control (RBAC), verification pipelines, and bulk data operations, accelerating user approval lifecycles and reducing verification turnaround times by 40%.",
+      "Optimized data ingestion and search workflows by refactoring SQL query indexes and state logic, eliminating redundant operations to increase overall system query performance by 30% under heavy load.",
+      "Designed a cost-efficient AI processing pipeline for automated profile enrichment, leveraging LLMs to aggregate external information and summarize records while decreasing AI execution expenses by 15% under scalability constraints.",
     ],
   },
   {

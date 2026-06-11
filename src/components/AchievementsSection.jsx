@@ -1,7 +1,7 @@
 const achievements = [
-  "Solved 400+ DSA problems on LeetCode, GeeksforGeeks, and Coding Ninjas.",
-  "Ranked in the top 1.5% among 140,000+ participants in CodeKaze 2024.",
-  "Achieved Gold Badge and top 1% nationwide ranking in NPTEL: Programming in Java and OOPs.",
+  "Ranked in the top 1.5% out of 1.4 lakh+ participants in the CodeKaze 2024 national-level coding contest.",
+  "Earned Gold Badge (securing top 1% nationwide) in NPTEL certifications for Programming in Java and OOPs.",
+  "Solved 400+ data structures and algorithm problems on LeetCode, GeeksforGeeks, and Coding Ninjas.",
 ];
 
 const AchievementsSection = () => {
