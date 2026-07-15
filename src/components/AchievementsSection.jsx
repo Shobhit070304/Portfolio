@@ -1,7 +1,7 @@
 const achievements = [
-  "Ranked in the top 1.5% out of 1.4 lakh+ participants in the CodeKaze 2024 national-level coding contest.",
-  "Earned Gold Badge (securing top 1% nationwide) in NPTEL certifications for Programming in Java and OOPs.",
-  "Solved 400+ data structures and algorithm problems on LeetCode, GeeksforGeeks, and Coding Ninjas.",
+  "Ranked in the top 1.5% out of 1.4L+ participants in the CodeKaze National Coding Contest (2024).",
+  "Earned NPTEL Gold Badge (top 1% nationwide) in Java & OOP (2025).",
+  "Solved 500+ DSA problems on LeetCode, GeeksforGeeks, and Coding Ninjas.",
 ];
 
 const AchievementsSection = () => {

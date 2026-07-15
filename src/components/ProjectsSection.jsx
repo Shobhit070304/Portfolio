@@ -1,21 +1,22 @@
 import { Badge } from "@/components/ui/badge";
 import { ExternalLink, Github } from "lucide-react";
-import Voltspot from "../assets/voltspot.png";
 import Linkly from "../assets/linkly.png";
+import RelayX from "../assets/relayx.png";
+
 
 const projects = [
   {
-    title: "Voltspot",
-    description: "EV charging platform featuring MongoDB 2Dsphere proximity searches, a WebSocket-driven network analytics dashboard tracking 4+ operational metrics, and a Redis cache-first query system serving 60% of requests from memory — reducing database load by 40% and handling 100+ concurrent users with sub-millisecond response rates.",
-    tags: ["TypeScript", "Node.js", "Express.js", "React.js", "MongoDB", "Redis", "Firebase"],
-    source: "https://github.com/Shobhit070304/VoltSpot",
-    demo: "https://voltspot.vercel.app",
-    image: Voltspot,
+    title: "RelayX",
+    description: "Distributed job processing platform with concurrent workers capable of processing 500+ jobs/hour, enabling reliable asynchronous task execution through PostgreSQL-backed queues. Implements row-level locking, transactional queue processing, exponential backoff retries, and dead-letter queues to eliminate duplicate execution and improve fault tolerance; containerized with Docker.",
+    tags: ["TypeScript", "Node.js", "Express.js", "PostgreSQL", "Redis", "Docker"],
+    source: "https://github.com/Shobhit070304/distributed-job-platform",
+    demo: null,
+    image: RelayX,
   },
   {
     title: "Linkly",
-    description: "High-performance URL shortening platform with custom aliases, click-limit thresholds, and expiration policies. Built a Redis cache-first redirect system reducing latency from ~80ms to <5ms (16× speedup). Integrated an async BullMQ pipeline and bot-detection middleware to offload telemetry to 10+ social platforms with zero latency overhead.",
-    tags: ["Node.js", "Express.js", "React.js", "PostgreSQL", "Redis", "BullMQ", "Firebase"],
+    description: "URL shortening platform with authentication, custom aliases, QR code generation, and analytics dashboards. Optimized redirects using a Redis caching layer, reducing latency from 80ms to <5ms (16x faster). Integrated BullMQ background workers for async click analytics, bot detection, and preview generation across 10+ social platforms.",
+    tags: ["TypeScript", "Node.js", "Express.js", "React.js", "PostgreSQL", "Redis", "BullMQ"],
     source: "https://github.com/Shobhit070304/Linkly",
     demo: "https://linkly1.vercel.app/",
     image: Linkly,
@@ -62,10 +63,12 @@ const ProjectsSection = () => {
                   <Github className="w-3 h-3" />
                   Source
                 </a>
-                <a href={project.demo} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground transition-colors">
-                  <ExternalLink className="w-3 h-3" />
-                  Demo
-                </a>
+                {project.demo && (
+                  <a href={project.demo} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground transition-colors">
+                    <ExternalLink className="w-3 h-3" />
+                    Demo
+                  </a>
+                )}
               </div>
             </div>
           </article>

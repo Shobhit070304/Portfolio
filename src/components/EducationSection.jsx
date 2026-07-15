@@ -5,7 +5,8 @@ const education = [
         institution: "Jamia Hamdard University",
         degree: "B.Tech in Computer Science and Engineering",
         period: "2021 – 2025",
-        description: "CGPA: 8.0/10 · Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks.",
+        cgpa: "CGPA: 8.0 / 10.0",
+        coursework: "Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks, System Design Basics.",
     },
 ];
 
@@ -29,12 +30,18 @@ const EducationSection = () => {
                                     </h3>
                                     <p className="text-xs text-muted-foreground font-medium">{edu.degree}</p>
                                 </div>
-                                <span className="text-xs text-muted-foreground whitespace-nowrap bg-secondary px-2 py-0.5 rounded-full">
-                                    {edu.period}
-                                </span>
+                                <div className="flex flex-col items-end gap-1">
+                                    <span className="text-xs text-muted-foreground whitespace-nowrap bg-secondary px-2 py-0.5 rounded-full">
+                                        {edu.period}
+                                    </span>
+                                    <span className="text-xs text-muted-foreground">
+                                        {edu.cgpa}
+                                    </span>
+                                </div>
                             </div>
                             <p className="text-xs text-muted-foreground mt-1 leading-relaxed">
-                                {edu.description}
+                                <span className="font-medium text-foreground/70">Relevant Coursework: </span>
+                                {edu.coursework}
                             </p>
                         </div>
                     </div>
