@@ -11,13 +11,16 @@ const HeroSection = () => {
         <h1 className="text-3xl md:text-4xl font-heading font-medium tracking-tight mb-3">
           Hi, I'm Shobhit
         </h1>
-        <p className="text-xs md:text-sm text-muted-foreground leading-relaxed max-w-lg mb-4">
+        <p className="text-xs md:text-sm text-muted-foreground leading-relaxed max-w-lg mb-1">
           Building reliable backend systems and scalable APIs that power real-world applications.
+        </p>
+        <p className="text-xs text-muted-foreground mb-4">
+          <a href="tel:+917428116302" className="hover:text-foreground transition-colors">+91 7428116302</a>
         </p>
         {/* Why this button showing cross on hover */}
         {/* I want to open this resume in new tab */}
 
-        <Button size="sm" target="_blank"  asChild className="gap-1.5 h-8 text-xs">
+        <Button size="sm" target="_blank" asChild className="gap-1.5 h-8 text-xs">
           <a href={Resume} className="opacity-90">
             <FileText className="w-3.5 h-3.5" />
             Resume

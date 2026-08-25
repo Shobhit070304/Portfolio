@@ -18,7 +18,7 @@ export default {
     },
     extend: {
       fontFamily: {
-        heading: ["Playfair Display", "Georgia", "serif"],
+        heading: ["Special Elite", "IM Fell English", "Georgia", "serif"],
         body: ["Inter", "system-ui", "sans-serif"],
       },
       colors: {
@@ -74,11 +74,24 @@ export default {
           from: { opacity: "0", transform: "translateY(10px)" },
           to: { opacity: "1", transform: "translateY(0)" },
         },
+        grain: {
+          "0%, 100%": { transform: "translate(0, 0)" },
+          "10%": { transform: "translate(-2%, -3%)" },
+          "20%": { transform: "translate(3%, 1%)" },
+          "30%": { transform: "translate(-1%, 4%)" },
+          "40%": { transform: "translate(4%, -2%)" },
+          "50%": { transform: "translate(-3%, 3%)" },
+          "60%": { transform: "translate(2%, -4%)" },
+          "70%": { transform: "translate(-4%, 1%)" },
+          "80%": { transform: "translate(1%, 3%)" },
+          "90%": { transform: "translate(3%, -1%)" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
         "fade-in": "fade-in 0.5s ease-out forwards",
+        grain: "grain 0.12s steps(1) infinite",
       },
     },
   },

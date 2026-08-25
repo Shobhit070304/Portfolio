@@ -8,10 +8,10 @@ const experiences = [
     period: "Jan 2026 – Jun 2026",
     logo: MrikalLogo,
     description: [
-      "Resolved critical database synchronization and data persistence issues across patient workflows, improving production reliability by 25% for appointments, billing, prescriptions, and admin services.",
-      "Engineered event-driven backend workflows to decouple billing and queue services, reducing inter-service dependencies and improving request-handling throughput by 30% under production workloads.",
-      "Implemented secure RBAC, OTP verification, and bulk Excel import/export workflows with validation for the admin portal, accelerating approval lifecycles and reducing verification turnaround time by 40%.",
-      "Optimized SQL queries, database indexing, and application state management by eliminating redundant operations, improving query performance by 30% under high-load scenarios.",
+      "Resolved critical database synchronization and data persistence issues across appointment, billing, prescription, and admin workflows, improving production reliability by 25%.",
+      "Engineered event-driven backend workflows to decouple billing and queue services, reducing inter-service dependencies and improving request-handling throughput by 30% under production load.",
+      "Implemented secure RBAC, OTP verification, and bulk Excel import/export with validation for the admin portal, accelerating approval lifecycles and cutting verification turnaround time by 40%.",
+      "Optimized SQL queries, database indexing, and application state handling by eliminating redundant operations, improving query performance by 30% under high-load scenarios.",
       "Built a cost-efficient LLM-powered data enrichment pipeline to automate profile summarization and external data aggregation, reducing API costs by 15% while improving data quality and scalability.",
     ],
   },
@@ -21,11 +21,12 @@ const experiences = [
     period: "Jan 2024 – Feb 2024",
     logo: CodsoftLogo,
     description: [
-      "Developed a full-stack hotel booking platform with REST APIs, JWT authentication, MongoDB, and React, enabling hotel search and reviews across 50+ hotel listings.",
-      "Optimized backend performance through MongoDB indexing and efficient API design while improving frontend performance using lazy loading, reusable components, and state management for a smoother user experience.",
+      "Developed a full-stack hotel booking platform with REST APIs, JWT authentication, MongoDB, and React, enabling hotel search and reviews across 50+ listings.",
+      "Optimized backend performance through MongoDB indexing and efficient API design, while improving frontend performance using lazy loading and reusable components.",
     ],
   },
 ];
+
 
 const WorkExperience = () => {
   return (

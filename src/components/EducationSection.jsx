@@ -4,11 +4,13 @@ const education = [
     {
         institution: "Jamia Hamdard University",
         degree: "B.Tech in Computer Science and Engineering",
-        period: "2021 – 2025",
+        period: "Sep. 2021 – May 2025",
+        location: "New Delhi, India",
         cgpa: "CGPA: 8.0 / 10.0",
         coursework: "Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks, System Design Basics.",
     },
 ];
+
 
 const EducationSection = () => {
     return (
@@ -33,6 +35,9 @@ const EducationSection = () => {
                                 <div className="flex flex-col items-end gap-1">
                                     <span className="text-xs text-muted-foreground whitespace-nowrap bg-secondary px-2 py-0.5 rounded-full">
                                         {edu.period}
+                                    </span>
+                                    <span className="text-xs text-muted-foreground">
+                                        {edu.location}
                                     </span>
                                     <span className="text-xs text-muted-foreground">
                                         {edu.cgpa}

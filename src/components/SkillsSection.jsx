@@ -1,27 +1,31 @@
 import { Badge } from "@/components/ui/badge";
 
 const skills = [
+  // Languages & Databases
   "C++",
   "JavaScript",
   "TypeScript",
-  "Python",
   "SQL",
-  "Node.js",
-  "Express.js",
-  "FastAPI",
-  "REST APIs",
-  "JWT",
   "PostgreSQL",
   "MongoDB",
   "Redis",
-  "AWS (Lambda, EC2, S3)",
-  "Docker",
-  "Git",
-  "CI/CD",
+  // Backend & Frameworks
+  "Node.js",
+  "Express.js",
   "React.js",
   "Next.js",
-  "HTML/CSS",
+  "REST APIs",
+  "JWT",
+  "BullMQ",
+  // Cloud & Tools
+  "AWS (EC2, Lambda, S3)",
+  "Docker",
+  "Git",
+  "Postman",
+  "LLM APIs",
+  "RAG",
 ];
+
 
 const SkillsSection = () => {
   return (

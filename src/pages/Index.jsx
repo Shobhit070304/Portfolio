@@ -11,7 +11,7 @@ import DockNavigation from "@/components/DockNavigation";
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background relative">
+    <div className="jitter-bg min-h-screen bg-background relative">
       <main className="max-w-2xl mx-auto px-5 py-12 pb-24 space-y-10 relative z-10">
         <HeroSection />
         <AboutSection />
