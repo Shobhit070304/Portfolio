@@ -1,21 +1,23 @@
 const achievements = [
-  "Ranked in the top 1.5% out of 1.4L+ participants in the CodeKaze National Coding Contest (2024).",
-  "Earned NPTEL Gold Badge (top 1% nationwide) in Java & OOP (2025).",
-  "Solved 500+ DSA problems on LeetCode, GeeksforGeeks, and Coding Ninjas.",
+  "Ranked in the top 1.5% among 1.4 lakh+ participants in CodeKaze 2024, a national-level coding contest.",
+  "Earned Gold Badge in NPTEL certifications for Programming in Java and OOPs, ranking in the top 1% nationwide.",
+  "Solved 500+ DSA problems across LeetCode, GeeksforGeeks, and Coding Ninjas.",
 ];
 
 const AchievementsSection = () => {
   return (
     <section className="animate-fade-in" style={{ animationDelay: "0.35s" }}>
-      <h2 className="text-lg font-heading font-medium mb-3">Achievements</h2>
-      <ul className="space-y-2">
+      <h2 className="text-lg font-heading font-medium mb-3 text-foreground">
+        Achievements
+      </h2>
+      <ul className="space-y-2.5">
         {achievements.map((item, index) => (
           <li
             key={index}
-            className="flex items-start gap-2 text-xs text-muted-foreground leading-relaxed"
+            className="flex items-start gap-2.5 text-xs leading-relaxed"
           >
             <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0" />
-            {item}
+            <span className="text-muted-foreground">{item}</span>
           </li>
         ))}
       </ul>

@@ -11,14 +11,21 @@ import DockNavigation from "@/components/DockNavigation";
 
 const Index = () => {
   return (
-    <div className="jitter-bg min-h-screen bg-background relative">
-      <main className="max-w-2xl mx-auto px-5 py-12 pb-24 space-y-10 relative z-10">
+    <div className="min-h-screen bg-background relative overflow-x-hidden">
+      {/* Subtle warm butterscotch ambient glow */}
+      <div className="butterscotch-glow pointer-events-none" aria-hidden="true" />
+
+      {/* Tactile jittery grain background */}
+      <div className="jitter-overlay" aria-hidden="true" />
+
+      <main className="max-w-4xl mx-auto px-6 sm:px-8 py-12 pb-28 space-y-12 md:space-y-14 relative z-10">
         <HeroSection />
         <AboutSection />
         <WorkExperience />
         <SkillsSection />
-        <EducationSection />
         <ProjectsSection />
+        <EducationSection />
+
         <AchievementsSection />
         <ProfileLinksSection />
         <ContactSection />
