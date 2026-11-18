@@ -21,7 +21,7 @@ const education = [
 const EducationSection = () => {
   return (
     <section className="animate-fade-in" style={{ animationDelay: "0.25s" }}>
-      <h2 className="text-lg font-heading font-medium mb-3 text-foreground">
+      <h2 className="text-xl font-heading font-semibold mb-3 text-foreground">
         Education
       </h2>
       <div className="space-y-4">

@@ -23,7 +23,7 @@ const HeroSection = () => {
           <span>Available for Software Engineer Roles</span>
         </div>
 
-        <h1 className="text-3xl md:text-4xl font-heading font-medium tracking-tight mb-3 text-foreground">
+        <h1 className="text-4xl md:text-5xl font-heading font-medium tracking-tight mb-3 text-foreground">
           Hi, I'm Shobhit
         </h1>
 

@@ -18,7 +18,7 @@ const Index = () => {
       {/* Tactile jittery grain background */}
       <div className="jitter-overlay" aria-hidden="true" />
 
-      <main className="max-w-4xl mx-auto px-6 sm:px-8 py-12 pb-28 space-y-12 md:space-y-14 relative z-10">
+      <main className="max-w-3xl mx-auto px-8 sm:px-12 py-14 pb-28 space-y-8 md:space-y-10 relative z-10">
         <HeroSection />
         <AboutSection />
         <WorkExperience />

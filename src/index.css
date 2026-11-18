@@ -4,34 +4,34 @@
 
 @layer base {
   :root {
-    /* Slight warm butterscotch light palette */
-    --background: 39 40% 96.2%;
-    --foreground: 28 30% 14%;
+    /* Clean white palette */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 9%;
 
-    --card: 39 34% 93.5%;
-    --card-foreground: 28 30% 14%;
+    --card: 0 0% 98%;
+    --card-foreground: 0 0% 9%;
 
-    --popover: 39 40% 96.5%;
-    --popover-foreground: 28 30% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 9%;
 
-    --primary: 28 34% 15%;
-    --primary-foreground: 40 50% 97%;
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 98%;
 
-    --secondary: 37 32% 89%;
-    --secondary-foreground: 28 30% 18%;
+    --secondary: 0 0% 95%;
+    --secondary-foreground: 0 0% 15%;
 
-    --muted: 37 25% 87%;
-    --muted-foreground: 28 16% 42%;
+    --muted: 0 0% 94%;
+    --muted-foreground: 0 0% 42%;
 
-    --accent: 38 45% 89%;
-    --accent-foreground: 28 34% 14%;
+    --accent: 0 0% 93%;
+    --accent-foreground: 0 0% 9%;
 
     --destructive: 0 75% 55%;
-    --destructive-foreground: 40 50% 98%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 36 24% 82%;
-    --input: 36 24% 82%;
-    --ring: 36 75% 46%;
+    --border: 0 0% 88%;
+    --input: 0 0% 88%;
+    --ring: 0 0% 20%;
 
     --radius: 0.75rem;
 
@@ -41,34 +41,34 @@
   }
 
   .dark {
-    /* Warm roasted espresso & amber butterscotch dark palette */
-    --background: 28 20% 8.5%;
-    --foreground: 39 36% 93%;
+    /* Pure sleek neutral black palette */
+    --background: 0 0% 0%;
+    --foreground: 0 0% 98%;
 
-    --card: 28 18% 12.5%;
-    --card-foreground: 39 36% 93%;
+    --card: 0 0% 4%;
+    --card-foreground: 0 0% 98%;
 
-    --popover: 28 20% 9.5%;
-    --popover-foreground: 39 36% 93%;
+    --popover: 0 0% 3%;
+    --popover-foreground: 0 0% 98%;
 
-    --primary: 38 52% 89%;
-    --primary-foreground: 28 30% 10%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
 
-    --secondary: 28 15% 17%;
-    --secondary-foreground: 38 30% 88%;
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 98%;
 
-    --muted: 28 14% 17%;
-    --muted-foreground: 34 18% 62%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 60%;
 
-    --accent: 32 18% 19%;
-    --accent-foreground: 39 38% 95%;
+    --accent: 0 0% 12%;
+    --accent-foreground: 0 0% 98%;
 
     --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 38 35% 95%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 30 18% 21%;
-    --input: 30 18% 21%;
-    --ring: 38 72% 58%;
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 0 0% 83%;
   }
 }
 
@@ -94,23 +94,17 @@
   }
 }
 
-/* ── Warm Butterscotch Ambient Glow ── */
+/* ── Ambient Glow (subtle, neutral) ── */
 .butterscotch-glow {
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: 0;
-  background: 
-    radial-gradient(circle at 18% 12%, rgba(245, 175, 45, 0.07) 0%, transparent 45%),
-    radial-gradient(circle at 82% 65%, rgba(217, 119, 6, 0.05) 0%, transparent 50%),
-    radial-gradient(circle at 50% 90%, rgba(180, 83, 9, 0.035) 0%, transparent 55%);
+  background: none;
 }
 
 .dark .butterscotch-glow {
-  background: 
-    radial-gradient(circle at 18% 12%, rgba(245, 175, 45, 0.045) 0%, transparent 45%),
-    radial-gradient(circle at 82% 65%, rgba(217, 119, 6, 0.035) 0%, transparent 50%),
-    radial-gradient(circle at 50% 90%, rgba(180, 83, 9, 0.025) 0%, transparent 55%);
+  background: none;
 }
 
 /* ── Subtle jittery tactile film grain background ── */

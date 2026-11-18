@@ -7,7 +7,7 @@ const achievements = [
 const AchievementsSection = () => {
   return (
     <section className="animate-fade-in" style={{ animationDelay: "0.35s" }}>
-      <h2 className="text-lg font-heading font-medium mb-3 text-foreground">
+      <h2 className="text-xl font-heading font-semibold mb-3 text-foreground">
         Achievements
       </h2>
       <ul className="space-y-2.5">

@@ -26,7 +26,7 @@ const WorkExperience = () => {
   return (
     <section className="animate-fade-in" style={{ animationDelay: "0.2s" }}>
       <div className="flex items-center justify-between mb-4">
-        <h2 className="text-lg font-heading font-medium text-foreground flex items-center gap-2">
+        <h2 className="text-xl font-heading font-semibold text-foreground flex items-center gap-2">
           <span>Work Experience</span>
         </h2>
         <span className="text-xs text-muted-foreground font-mono">

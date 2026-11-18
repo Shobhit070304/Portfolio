@@ -30,7 +30,7 @@ const profiles = [
 const ProfileLinksSection = () => {
   return (
     <section className="animate-fade-in" style={{ animationDelay: "0.4s" }}>
-      <h2 className="text-lg font-heading font-medium mb-3 text-foreground">
+      <h2 className="text-xl font-heading font-semibold mb-3 text-foreground">
         Competitive &amp; Coding Profiles
       </h2>
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">

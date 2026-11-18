@@ -121,7 +121,7 @@ const skills = [
 const SkillsSection = () => {
   return (
     <section className="animate-fade-in" style={{ animationDelay: "0.3s" }}>
-      <h2 className="text-lg font-heading font-medium text-foreground mb-3">
+      <h2 className="text-xl font-heading font-semibold text-foreground mb-3">
         Technical Skills
       </h2>
 
