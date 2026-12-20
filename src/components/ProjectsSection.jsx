@@ -13,8 +13,8 @@ const projects = [
     title: "BuildScape",
     subtitle: "Developer Learning Platform",
     description:
-      "BuildScape is a developer learning platform where engineers follow structured tracks to master production architectures, complete milestones, and build a verifiable portfolio.",
-    techStack: ["Next.js", "TypeScript", "Express", "MongoDB", "Redis", "OAuth", "SSE"],
+      "BuildScape is a guided software engineering platform with 11 multi-phase project blueprints across Go, Next.js, FastAPI, Spring Boot, and Rust—featuring reflection checks, a streaming AI coding tutor, Markdown notes, a 365-day activity heatmap, and a retryable MongoDB outbox worker.",
+    techStack: ["Next.js", "TypeScript", "Express", "MongoDB", "Upstash Redis", "Groq", "OAuth", "Docker"],
     source: "https://github.com/Shobhit070304/BuildScape",
     demo: "https://buildscapee.vercel.app/",
     image: BuildScapeImg,
@@ -22,10 +22,10 @@ const projects = [
   {
     id: "relayx",
     title: "RelayX",
-    subtitle: "Background Job Processing Engine",
+    subtitle: "Distributed Background Job Platform",
     description:
-      "RelayX is a distributed background job engine pairing Redis for fast dispatch with PostgreSQL for durable audit logging, with built-in idempotency, retries, and a real-time ops console.",
-    techStack: ["Node.js", "TypeScript", "Express", "Redis", "BullMQ", "PostgreSQL", "Next.js", "SSE"],
+      "RelayX is a distributed background job platform pairing BullMQ and Redis for fast execution with PostgreSQL for durable audit logging—featuring live outbound webhooks, atomic Lua rate limiting, abortable timeouts, Dead-Letter recovery, and a real-time SSE dashboard.",
+    techStack: ["Node.js", "TypeScript", "Express", "Redis", "BullMQ", "PostgreSQL", "Next.js", "SSE", "Docker"],
     source: "https://github.com/Shobhit070304/distributed-job-platform",
     demo: "https://relayyx.vercel.app/",
     image: RelayXImg,
@@ -35,8 +35,8 @@ const projects = [
     title: "Loopdesk",
     subtitle: "Autonomous Support & Policy Copilot",
     description:
-      "Loopdesk is an AI support platform that drafts email replies grounded in your policy documents, with a human review queue before anything gets sent.",
-    techStack: ["Python", "FastAPI", "Next.js", "PostgreSQL", "pgvector", "Redis", "LLM"],
+      "Loopdesk is a multi-tenant AI support and email automation platform that connects to Resend inboxes, masks PII before inference, retrieves policies via hybrid pgvector and full-text search with two-tier caching, and verifies reply grounding before sending or queuing for human review.",
+    techStack: ["Python", "FastAPI", "Next.js", "PostgreSQL", "pgvector", "Redis", "Groq", "Gemini", "Resend"],
     source: "https://github.com/Shobhit070304/Loopdesk",
     demo: "https://loopdeskx.vercel.app/",
     image: LoopDeskImg,
