@@ -4,177 +4,57 @@
 
 @layer base {
   :root {
-    /* Clean white palette */
-    --background: 0 0% 100%;
+    --background: 0 0% 98%;
     --foreground: 0 0% 9%;
-
-    --card: 0 0% 98%;
+    --card: 0 0% 100%;
     --card-foreground: 0 0% 9%;
-
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 9%;
-
     --primary: 0 0% 9%;
     --primary-foreground: 0 0% 98%;
-
-    --secondary: 0 0% 95%;
+    --secondary: 0 0% 94%;
     --secondary-foreground: 0 0% 15%;
-
     --muted: 0 0% 94%;
     --muted-foreground: 0 0% 42%;
-
     --accent: 0 0% 93%;
     --accent-foreground: 0 0% 9%;
-
     --destructive: 0 75% 55%;
     --destructive-foreground: 0 0% 98%;
-
-    --border: 0 0% 88%;
-    --input: 0 0% 88%;
+    --border: 0 0% 89%;
+    --input: 0 0% 89%;
     --ring: 0 0% 20%;
-
-    --radius: 0.75rem;
-
-    /* Custom tokens */
-    --font-heading: 'Special Elite', 'IM Fell English', Georgia, serif;
-    --font-body: 'Inter', system-ui, sans-serif;
+    --radius: 0.5rem;
   }
 
   .dark {
-    /* Pure sleek neutral black palette */
-    --background: 0 0% 0%;
-    --foreground: 0 0% 98%;
-
-    --card: 0 0% 4%;
-    --card-foreground: 0 0% 98%;
-
-    --popover: 0 0% 3%;
-    --popover-foreground: 0 0% 98%;
-
-    --primary: 0 0% 98%;
-    --primary-foreground: 0 0% 9%;
-
-    --secondary: 0 0% 10%;
-    --secondary-foreground: 0 0% 98%;
-
-    --muted: 0 0% 10%;
-    --muted-foreground: 0 0% 60%;
-
+    --background: 0 0% 4%;
+    --foreground: 0 0% 93%;
+    --card: 0 0% 6%;
+    --card-foreground: 0 0% 93%;
+    --popover: 0 0% 6%;
+    --popover-foreground: 0 0% 93%;
+    --primary: 0 0% 93%;
+    --primary-foreground: 0 0% 6%;
+    --secondary: 0 0% 11%;
+    --secondary-foreground: 0 0% 93%;
+    --muted: 0 0% 11%;
+    --muted-foreground: 0 0% 54%;
     --accent: 0 0% 12%;
-    --accent-foreground: 0 0% 98%;
-
+    --accent-foreground: 0 0% 93%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-
-    --border: 0 0% 15%;
-    --input: 0 0% 15%;
-    --ring: 0 0% 83%;
+    --border: 0 0% 14%;
+    --input: 0 0% 14%;
+    --ring: 0 0% 80%;
   }
-}
 
-@layer base {
   * {
     @apply border-border;
   }
 
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: var(--font-body);
-  }
-
-  h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-heading);
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
 }
-
-@layer utilities {
-  .heading-display {
-    font-family: var(--font-heading);
-    @apply font-medium tracking-tight;
-  }
-}
-
-/* ── Ambient Glow (subtle, neutral) ── */
-.butterscotch-glow {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-  background: none;
-}
-
-.dark .butterscotch-glow {
-  background: none;
-}
-
-/* ── Subtle jittery tactile film grain background ── */
-@keyframes jitter {
-  0% { transform: translate(0, 0); }
-  10% { transform: translate(-2px, -3px); }
-  20% { transform: translate(3px, 1px); }
-  30% { transform: translate(-1px, 2px); }
-  40% { transform: translate(2px, -2px); }
-  50% { transform: translate(-2px, 2px); }
-  60% { transform: translate(1px, -3px); }
-  70% { transform: translate(-3px, 1px); }
-  80% { transform: translate(2px, 2px); }
-  90% { transform: translate(-1px, -2px); }
-  100% { transform: translate(0, 0); }
-}
-
-.jitter-overlay {
-  position: fixed;
-  top: -20px;
-  left: -20px;
-  width: calc(100vw + 40px);
-  height: calc(100vh + 40px);
-  pointer-events: none;
-  z-index: 1;
-  opacity: 0.045;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.8 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-  background-size: 130px 130px;
-  animation: jitter 0.2s steps(2) infinite;
-}
-
-.dark .jitter-overlay {
-  opacity: 0.065;
-}
-
-/* Backward compatibility for jitter-bg */
-.jitter-bg::before {
-  content: '';
-  position: fixed;
-  top: -20px;
-  left: -20px;
-  width: calc(100vw + 40px);
-  height: calc(100vh + 40px);
-  pointer-events: none;
-  z-index: 1;
-  opacity: 0.045;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.8 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-  background-size: 130px 130px;
-  animation: jitter 0.2s steps(2) infinite;
-}
-
-.dark .jitter-bg::before {
-  opacity: 0.065;
-}
-
-/* Subtle clean animation helpers */
-@keyframes pulseSubtle {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.4; transform: scale(0.92); }
-}
-
-.pulse-dot {
-  animation: pulseSubtle 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-}
-
-/* Smooth reveal utility */
-.card-hover-lift {
-  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.22s ease;
-}
-.card-hover-lift:hover {
-  transform: translateY(-2px);
-}
-
