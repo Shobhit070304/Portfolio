@@ -86,14 +86,14 @@ export default function Index({ initialTab = "overview" }) {
   const exp = experiences[0];
 
   return (
-    <div className="relative min-h-screen bg-background text-foreground flex flex-col justify-center">
+    <div className="relative min-h-screen bg-background text-foreground flex flex-col">
       {/* Subtle top-center ambient light */}
       <div
         aria-hidden="true"
         className="pointer-events-none fixed inset-x-0 top-0 h-[340px] bg-[radial-gradient(ellipse_55%_50%_at_50%_0%,rgba(255,255,255,0.045),transparent)] hidden dark:block"
       />
 
-      <div className="relative z-10 mx-auto w-full max-w-2xl px-5 py-8 sm:px-6">
+      <div className="relative z-10 mx-auto w-full max-w-2xl px-5 pt-8 pb-6 sm:px-6 sm:pt-12 sm:pb-8">
         {/* ── Top Header & Tabs ── */}
         <header className="flex items-center justify-between gap-4">
           <button
@@ -102,7 +102,7 @@ export default function Index({ initialTab = "overview" }) {
             className="text-left"
           >
             <div className="flex items-center gap-2">
-              <h1 className="text-[15px] font-normal tracking-tight text-foreground/90">
+              <h1 className="text-[15px] font-semibold tracking-tight text-foreground/95">
                 {profile.name}
               </h1>
               <span
@@ -186,7 +186,7 @@ export default function Index({ initialTab = "overview" }) {
         </nav>
 
         {/* ── Active Tab Content ── */}
-        <main className="py-12 sm:py-14">
+        <main className="py-8 sm:py-10 sm:h-[635px] sm:overflow-y-auto">
           {activeTab === "overview" && (
             <div className="space-y-8">
               {/* Simple, friendly, high-signal bio (3 short paras) */}
@@ -201,9 +201,8 @@ export default function Index({ initialTab = "overview" }) {
                 <p>
                   Give me a cup of coffee and I&apos;m comfortable anywhere —{" "}
                   <span className="text-foreground/75">backend</span>,{" "}
-                  <span className="text-foreground/75">system design</span>,{" "}
-                  <span className="text-foreground/75">AI</span>, or{" "}
-                  <span className="text-foreground/75">frontend</span>.
+                  <span className="text-foreground/75">system design</span> or{" "}
+                  <span className="text-foreground/75">AI</span>.
                   I&apos;m not tied to one language and pick up new work
                   smoothly.
                 </p>

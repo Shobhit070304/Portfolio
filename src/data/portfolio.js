@@ -47,7 +47,7 @@ export const skillGroups = [
   },
   {
     label: "AI Tooling",
-    items: ["Claude", "Codex", "Antigravity", "Cursor"],
+    items: ["Claude", "Codex", "Antigravity"],
   },
 ];
 
