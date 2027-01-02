@@ -1,3 +1,19 @@
+import relayxLogoRaw from "../assets/relayx_logo?raw";
+import loopdeskLogoRaw from "../assets/loopdesk_logo?raw";
+import buildscapeLogoRaw from "../assets/buildscape_logo?raw";
+import storiiLogoRaw from "../assets/storii_logo?raw";
+import linklyLogoRaw from "../assets/linkly_logo?raw";
+import mrikalLogo from "../assets/mrikal.png";
+import mediumLogo from "../assets/medium.png";
+
+const svgToDataUri = (svg) =>
+  `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
+
+export const assets = {
+  mrikalLogo,
+  mediumLogo,
+};
+
 export const profile = {
   name: "Shobhit Sharma",
   role: "Software Engineer",
@@ -8,6 +24,7 @@ export const profile = {
   links: {
     github: "https://github.com/Shobhit070304",
     linkedin: "https://www.linkedin.com/in/shobhit-sharma-17bb4223a/",
+    medium: "https://medium.com/@sharmashobhit1000",
     leetcode: "https://leetcode.com/u/sharmashobhit1000/",
     gfg: "https://auth.geeksforgeeks.org/user/Shobhit070304/",
     codingNinjas:
@@ -40,7 +57,7 @@ export const skillGroups = [
       "RAG",
       "LangChain",
       "Groq & Gemini",
-      "AWS (Lambda, EC2, S3)",
+      "AWS (Lambda/EC2/S3)",
       "Docker",
       "GitHub Actions",
     ],
@@ -54,6 +71,7 @@ export const skillGroups = [
 export const experiences = [
   {
     company: "Mrikal",
+    logo: mrikalLogo,
     role: "Software Engineer Intern",
     duration: "5 months",
     location: "Gurugram, India",
@@ -111,6 +129,8 @@ export const projects = [
   {
     id: "relayx",
     title: "RelayX",
+    logo: svgToDataUri(relayxLogoRaw),
+    logoBg: "bg-transparent",
     subtitle: "Background Job Platform",
     year: "2026",
     featured: true,
@@ -141,6 +161,8 @@ export const projects = [
   {
     id: "loopdesk",
     title: "Loopdesk",
+    logo: svgToDataUri(loopdeskLogoRaw),
+    logoBg: "bg-transparent border border-border/80",
     subtitle: "AI Email Support Agent",
     year: "2026",
     featured: true,
@@ -171,6 +193,8 @@ export const projects = [
   {
     id: "buildscape",
     title: "BuildScape",
+    logo: svgToDataUri(buildscapeLogoRaw),
+    logoBg: "bg-transparent border border-border/80",
     subtitle: "Developer Learning Platform",
     year: "2026",
     featured: true,
@@ -201,6 +225,8 @@ export const projects = [
   {
     id: "storii",
     title: "Storii",
+    logo: svgToDataUri(storiiLogoRaw),
+    logoBg: "bg-transparent border border-border/60",
     subtitle: "Story & Q&A Platform",
     year: "2025",
     featured: false,
@@ -227,6 +253,8 @@ export const projects = [
   {
     id: "linkly",
     title: "Linkly",
+    logo: svgToDataUri(linklyLogoRaw),
+    logoBg: "bg-neutral-900/80 border border-border/80 p-1",
     subtitle: "Fast URL Shortener",
     year: "2025",
     featured: false,
@@ -259,15 +287,23 @@ export const codingProfiles = [
     url: profile.links.leetcode,
   },
   {
-    name: "GeeksforGeeks",
-    url: profile.links.gfg,
-  },
-  {
-    name: "Coding Ninjas",
-    url: profile.links.codingNinjas,
-  },
-  {
     name: "HackerRank",
     url: profile.links.hackerrank,
+  },
+];
+
+export const recentReads = [
+  {
+    title: "A Deep Dive into Concurrency in Golang",
+    url: "https://medium.com/@shivambhadani_/a-deep-dive-into-concurrency-in-golang-understanding-goroutines-channels-wait-groups-c6a2dc8ee0c4",
+  },
+  {
+    title: "Idempotent Keys: Saving Users from Double Charges",
+    url: "https://medium.com/@poojaauma/idempotent-keys-the-tiny-safety-feature-that-saves-users-from-double-charges-3398a0d941b2",
+  },
+  {
+    title:
+      "How to Send 1 Million Notifications Without Overwhelming Your System",
+    url: "https://medium.com/@codefarm0/system-design-interview-how-would-you-send-1-million-notifications-without-overwhelming-your-5a59b723127d",
   },
 ];
